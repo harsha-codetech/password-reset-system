@@ -1,0 +1,23 @@
+password-reset-system/
+├── .github/
+│   └── workflows/
+│       └── pipeline.yml       # GitHub Actions CI/CD script
+├── k8s/                       # Kubernetes manifests
+│   ├── deployment.yaml        # Deployment logic
+│   └── service.yaml           # Load balancer/Networking logic
+├── src/
+│   ├── main/
+│   │   ├── java/com/auth/
+│   │   │   ├── PasswordResetApp.java   # Main Entry Point
+│   │   │   ├── service/
+│   │   │   │   └── OtpService.java     # Logic for OTP
+│   │   │   └── model/
+│   │   │       └── OtpData.java        # Simple POJO for OTP storage
+│   │   └── resources/
+│   │       └── application.properties
+│   └── test/
+│       └── java/com/auth/
+│           └── OtpServiceTest.java     # JUnit 5 Tests
+├── Dockerfile                  # Container instructions
+├── pom.xml                     # Maven dependencies
+└── .gitignore

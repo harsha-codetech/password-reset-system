@@ -1,0 +1,29 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: password-reset-deployment
+  labels:
+    app: password-reset
+spec:
+  replicas: 2 # Runs two instances for high availability
+  selector:
+    matchLabels:
+      app: password-reset
+  template:
+    metadata:
+      labels:
+        app: password-reset
+    spec:
+      containers:
+      - name: password-reset-app
+        # Replace 'your-username' with your actual Docker Hub ID
+        image: your-username/password-reset-service:latest
+        ports:
+        - containerPort: 8080
+        env:
+        - name: SPRING_PROFILES_ACTIVE
+          value: "prod"
+        resources:
+          limits:
+            memory: "512Mi"
+            cpu: "500m"

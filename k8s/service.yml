@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: password-reset-service
+spec:
+  selector:
+    app: password-reset # Must match the label in the deployment
+  ports:
+    - protocol: TCP
+      port: 80         # The port accessible from outside the cluster
+      targetPort: 8080 # The port your Spring Boot app is listening on
+  type: LoadBalancer   # Use 'NodePort' if you are testing on Minikube/local

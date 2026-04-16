@@ -1,0 +1,45 @@
+# --- Maven ---
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+# If you are using the Maven Wrapper
+.mvn/wrapper/maven-wrapper.jar
+
+# --- Compiled files ---
+*.class
+*.jar
+*.war
+*.ear
+
+# --- IDE Specifics ---
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# Eclipse
+.settings/
+.project
+.classpath
+bin/
+.metadata/
+
+# VS Code
+.vscode/
+
+# --- Operating System ---
+.DS_Store
+Thumbs.db
+
+# --- Environment/Logs ---
+*.log
+.env
+.env.local
